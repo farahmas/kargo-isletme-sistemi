@@ -1,0 +1,161 @@
+
+.login-bg {
+  position: fixed;
+  inset: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  background-image: url("/login-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  animation: bgMove 40s linear infinite alternate;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+@keyframes bgMove {
+  0% {
+    background-position: center top;
+  }
+  100% {
+    background-position: center bottom;
+  }
+}
+
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 1;
+  pointer-events: none;
+}
+
+
+.login-box {
+  position: relative;
+  z-index: 2;
+
+  max-width: 520px;
+  width: 90%;
+
+  text-align: center;
+  color: #ffffff;
+
+  padding: 56px 64px;
+  border-radius: 18px;
+
+  background: rgba(20, 20, 20, 0.65);
+  backdrop-filter: blur(8px);
+
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.65);
+}
+
+
+.login-box h1 {
+  font-size: 42px;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.login-box p {
+  font-size: 16px;
+  opacity: 0.85;
+  margin-bottom: 36px;
+  color: #e5e7eb;
+}
+
+
+.login-buttons {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.login-buttons button {
+  padding: 14px 32px;
+  font-size: 15px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #ffffff;
+
+  transition: all 0.25s ease;
+}
+
+.login-buttons button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.6);
+}
+
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+
+.login-form input {
+  padding: 16px 18px;
+  border-radius: 12px;
+  border: none;
+
+  font-size: 15px;
+  outline: none;
+
+  background: rgba(255,255,255,0.15);
+  color: #ffffff;
+
+  backdrop-filter: blur(8px);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.25);
+
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+
+
+.login-form input::placeholder {
+  color: #64748b;
+}
+
+
+.login-form button {
+  margin-top: 8px;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #ffffff;
+
+  transition: all 0.25s ease;
+}
+
+.login-form button:hover {
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.6);
+}
+
+
+.error-text {
+  color: #f87171;
+  font-size: 14px;
+}
+
+
+
+
