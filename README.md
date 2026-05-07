@@ -1,5 +1,7 @@
 # Kargo Business System — Cargo Load & Route Planning (Kocaeli → KOU Umuttepe)
 
+**Team:** Farahnozkhon Dilovarovna Masumova & Hayrunisa Korkulu
+
 A full-stack web application that manages cargo requests from Kocaeli district stations and performs vehicle loading + route planning to Kocaeli University (Umuttepe). The system supports Admin and User panels, JWT authentication, and map-based route visualization.
 
 📄 Full documentation (PDF): **README.pdf**  
